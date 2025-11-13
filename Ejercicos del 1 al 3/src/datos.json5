@@ -1,0 +1,29 @@
+// Configuración de ejemplo en JSON5
+{
+  // Puedes usar comentarios
+  name: 'Proyecto AEM', // clave sin comillas
+  version: '1.0.0',
+  active: true,
+  
+  paths: {
+    src: './src',
+    dist: './dist',
+  },
+
+  authors: [
+    'Francisco Ogarrio', // comentario dentro del array
+    'Equipo PMI',
+  ],
+
+  settings: {
+    mode: 'development', // sin comillas en la clave
+    retries: 3,
+    debug: true,
+    features: {
+      translations: true,
+      analytics: false,
+    },
+  },
+
+  
+}

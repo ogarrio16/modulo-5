@@ -1,0 +1,25 @@
+# Este es un comentario
+nombre: Francisco Ogarrio
+proyecto: GC-Platform
+activo: true
+version: 1.0.0
+
+# Estructura anidada (objetos)
+configuracion:
+  entorno: desarrollo
+  servidor:
+    host: localhost
+    puerto: 8080
+
+# Lista (array)
+dependencias:
+  - webpack
+  - css-loader
+  - style-loader
+
+# Lista de objetos
+usuarios:
+  - nombre: Ana
+    rol: editora
+  - nombre: Carlos
+    rol: publicador
